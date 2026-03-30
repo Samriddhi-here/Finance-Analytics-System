@@ -1,0 +1,12 @@
+# VS Code settings
+.vscode/
+
+# Compiled Java class files
+*.class
+
+# Generated reports/data
+finance_report.csv
+
+# System files
+.DS_Store
+Thumbs.db
